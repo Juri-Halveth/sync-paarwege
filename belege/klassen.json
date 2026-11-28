@@ -1,0 +1,16 @@
+{
+  "population": 65536,
+  "all_classes": 2836,
+  "tight_classes": 1815,
+  "never_sometimes_always_missed": [
+    1609,
+    153,
+    53
+  ],
+  "example_missed_total": [
+    12,
+    24
+  ],
+  "lost_labelled": 2992,
+  "source_archive_sha256": "853439a85e1c48aec47e943ab79ed0a6624ce5238842e180bf2c4e798f6cc9d4"
+}

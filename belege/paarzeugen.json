@@ -1,0 +1,336 @@
+{
+  "scope": "All labelled complete binary four-state DFAs, full starting set, A before B",
+  "baseline_source_archive_sha256": "8718148cba4ea0e391b6211975bb6ebe3c26df842d2e3be29cdd8b5fa8084768",
+  "baseline_order": "Reverse BFS seeded on (0,0)..(3,3), incoming edges by lexicographic source pair then A,B; try each maximal pair.",
+  "definitions": {
+    "strict_at_bound": "No word resets at the lower bound; for this full-set trial the reference also gives the strictly larger optimum.",
+    "contexts": "An ordered-by-value state pair and the image of the entire start set. Counts refer only to formerly open cases."
+  },
+  "counts": {
+    "automata": 65536,
+    "baseline_shortest": 39648,
+    "new_shortest": 42640,
+    "baseline_no_reset": 14016,
+    "new_no_reset": 14016,
+    "baseline_open": 11872,
+    "new_strict_at_bound": 8880,
+    "distinct_rotated_candidates_available_summed_over_open_machines": 29864,
+    "open_cases_certifiable_by_rotating_stored_maximal_pair_witnesses": 484,
+    "alternative_contexts_popped": 65506,
+    "alternative_contexts_discovered": 66492,
+    "largest_context_search_discovered": 15,
+    "additional_shortest_certificates": 2992
+  },
+  "rescued_by_length": {
+    "2": 240,
+    "3": 2008,
+    "4": 588,
+    "5": 156
+  },
+  "strict_gap_reference_optimum_minus_bound": {
+    "1": 6720,
+    "2": 1872,
+    "3": 288
+  },
+  "attached_example": {
+    "A": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "B": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "certificate": {
+      "baseline": "open",
+      "status": "shortest",
+      "word": "ABA",
+      "bound": 3,
+      "pair": [
+        1,
+        3
+      ],
+      "first_pair_word": "BBA",
+      "contexts_popped": 6,
+      "contexts_discovered": 7
+    },
+    "words": {
+      "AAB": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "ABA": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      "BAA": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      },
+      "BBA": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "same_pair_target_and_rotation": {
+    "A": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "B": [
+      0,
+      2,
+      0,
+      1
+    ],
+    "certificate": {
+      "baseline": "open",
+      "status": "shortest",
+      "word": "BAA",
+      "bound": 3,
+      "pair": [
+        1,
+        3
+      ],
+      "first_pair_word": "ABA",
+      "contexts_popped": 8,
+      "contexts_discovered": 8
+    },
+    "words": {
+      "ABA": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "BAA": {
+        "pair_trace": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "full_trace": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    }
+  }
+}
